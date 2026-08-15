@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "Abdul.vitals",
+  "name": "Vitals",
+  "version": "1.0.0",
+  "author": "Community",
+  "description": "A compact bar widget for CPU, memory, storage, temperature, and network vitals.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "Vitals.qml"
+  },
+  "barWidget": {
+    "defaultSection": "right"
+  }
+}
